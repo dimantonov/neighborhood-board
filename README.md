@@ -1,4 +1,8 @@
 # Neighborhood Board 🏘️
+
+**Live demo:** https://neighborhood-board.onrender.com
+
+> Note: hosted on Render's free tier, so the first load after inactivity can take about a minute while the instance wakes up. Google sign-in is not configured in this deployment (credentials are read from environment variables); regular registration/login works.
 Web application for neighborhood community board – posting and viewing local ads.
 
 ## Features
