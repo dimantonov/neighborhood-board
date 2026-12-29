@@ -34,4 +34,3 @@ Previously deployed on AWS.
 - Dimitri Antonov ([@dimantonov](https://github.com/dimantonov))
 - Nisim Sharabi ([@nisimsh44-cloud](https://github.com/nisimsh44-cloud))
 
-Team project developed as part of an applied application development course.
